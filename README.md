@@ -32,4 +32,4 @@ I used Generative AI tools (such as Claude) as a learning aid in this course. Th
 - Project 7 Chapter 16: Natural Language Processing<br>
 
 ## Link to the Project Notebooks:<br>
-[Link to Project on Google](PASTE_YOUR_GOOGLE_DRIVE_FOLDER_LINK_HERE)<br>
+[Link to Project on Google](https://drive.google.com/drive/folders/1h8OSWllAkaEsa2dZ4UOWU3a4dqedCM5j?usp=sharing)<br>
